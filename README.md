@@ -40,3 +40,18 @@ This command builds the Next.js client, FastAPI server, setups PostgreSQL (pre-l
 - **Demo Workspace URL**: `http://localhost:3000/demo`
 - **Default Username**: `kasi@lumivox.ai`
 - **Default Password**: `admin123`
+
+
+## Platform architecture
+
+Lumivox is structured as a service-oriented voice-AI product:
+
+```text
+Next.js dashboard → Python API layer → Agent/call services → Database and provider integrations
+```
+
+The frontend provides product and operations surfaces while the backend owns API behavior, authentication, agent configuration, calls, knowledge workflows, and persistence.
+
+## Recruiter review
+
+The project demonstrates cross-language full-stack engineering: React/Next.js for product delivery, Python APIs for service logic, Docker for repeatable environments, and domain modules for agents, calls, tenants, and knowledge.
