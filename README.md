@@ -1,0 +1,42 @@
+# Lumivox Multilingual AI Voice SaaS Platform
+
+Lumivox provides multilingual (English, Telugu, Hindi, Tamil, Kannada, Malayalam) AI voice agents that qualification leads, book appointments, search organization knowledge bases (RAG), and sync with CRM platforms 24/7.
+
+## Tech Stack
+- **Frontend**: Next.js (App Router), React, TailwindCSS, Framer Motion
+- **Backend**: FastAPI, WebSockets, SQLAlchemy
+- **Data & Cache**: PostgreSQL (pgvector), Redis
+- **Containerization**: Docker, Docker Compose
+
+---
+
+## Getting Started
+
+### Prerequisites
+- Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+- Install [Node.js v18+](https://nodejs.org/) (for local frontend editing)
+- Install [Python 3.10+](https://www.python.org/) (for local backend editing)
+
+### Setup & Run
+1. Clone the project or navigate to the directory:
+   ```bash
+   cd C:\Users\kasi\.gemini\antigravity\scratch\lumivox
+   ```
+
+2. Copy the environment variables:
+   ```bash
+   cp .env.example .env
+   ```
+
+3. Spin up the infrastructure using Docker Compose:
+   ```bash
+   docker compose up --build
+   ```
+
+This command builds the Next.js client, FastAPI server, setups PostgreSQL (pre-loaded with RAG vector features), and sets up Redis.
+
+### Default Login
+- **Frontend Dashboard URL**: `http://localhost:3000`
+- **Demo Workspace URL**: `http://localhost:3000/demo`
+- **Default Username**: `kasi@lumivox.ai`
+- **Default Password**: `admin123`
