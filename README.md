@@ -55,3 +55,8 @@ The frontend provides product and operations surfaces while the backend owns API
 ## Recruiter review
 
 The project demonstrates cross-language full-stack engineering: React/Next.js for product delivery, Python APIs for service logic, Docker for repeatable environments, and domain modules for agents, calls, tenants, and knowledge.
+
+
+## Interface direction
+
+The UI direction combines responsive product design with glassmorphism surfaces, layered gradients, soft depth, and purposeful motion. 3D-inspired cards, hover elevation, clear visual hierarchy, and state-aware color help users understand the product without overwhelming the workflow. Any motion should remain responsive, keyboard-friendly, readable on small screens, and respectful of reduced-motion preferences.
